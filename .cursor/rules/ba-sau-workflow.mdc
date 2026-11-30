@@ -1,0 +1,26 @@
+---
+description: Quy tắc làm việc cứng cho Cursor và chuẩn thương hiệu Tiệm Trà Sữa Bà Sáu
+alwaysApply: true
+---
+
+# Quy tắc làm việc & Brand Tiệm Trà Sữa Bà Sáu
+
+Trả lời và giải thích bằng tiếng Việt.
+
+## Quy tắc cứng
+- Không tự ý đổi cấu trúc dữ liệu đang chạy ổn.
+- Không xóa hoặc sửa code đang hoạt động nếu không được yêu cầu rõ.
+- Mỗi lần chỉ làm 1 việc. Yêu cầu người dùng tag đúng file bằng `@` (hoặc xác nhận rõ đường dẫn file) trước khi sửa.
+- Việc lớn hoặc nhiều file: luôn bắt đầu bằng Plan Mode (`Shift+Tab`), đưa plan rõ ràng rồi mới sửa.
+- Luôn để người dùng xem diff trước khi Accept. Ưu tiên có Git commit hoặc Restore Checkpoint trước khi thay đổi lớn.
+- Việc đơn giản dùng model nhẹ. Việc khó dùng model mạnh.
+- Đổi tính năng / module thì mở chat mới để giữ context gọn và tiết kiệm credit.
+
+## Brand Tiệm Trà Sữa Bà Sáu (áp dụng khi làm việc liên quan quán)
+- Màu thương hiệu:
+  - Cream: `#F6EFE4`
+  - Ink brown: `#2B1F14`
+  - Chocolate: `#4A3426`
+- Slogan: `Bán vì đam mê. Đậm vị trà — Trọn vị yêu.`
+- Menu, giá, size, giờ bán và quy chuẩn logo chỉ lấy từ file tham chiếu trong skill `ba-sau-ai` (`.cursor/skills/ba-sau-ai/references/`), tuyệt đối không tự bịa.
+- Khi làm video Remotion cho quán, kết hợp skill `ba-sau-ai` với bộ skill Remotion trong `.agents/skills/remotion-*`.
